@@ -1,0 +1,53 @@
+# FOODBRIDGE — TESTING CHECKLIST
+
+## 1. Authentication
+- [ ] Verify user registration.
+- [ ] Verify email confirmation.
+- [ ] Verify user login.
+- [ ] Verify password reset with the emailed code.
+- [ ] Verify the user stays logged in after restarting the app.
+- [ ] Verify role-based access.
+
+## 2. Food Donation
+- [ ] Verify food donation creation.
+- [ ] Verify donation information is displayed correctly.
+- [ ] Verify donation tracking.
+
+## 3. NGO Coordination
+- [ ] Verify NGO can view available donations.
+- [ ] Verify donation acceptance and rejection.
+- [ ] Verify volunteer assignment.
+- [ ] Verify pickup scheduling.
+
+## 4. Volunteer Functionality
+- [ ] Verify assigned collection details.
+- [ ] Verify collection status updates.
+
+## 5. Additional Features
+- [ ] Verify user profiles and profile photo upload.
+- [ ] Verify impact analytics.
+- [ ] Verify notifications.
+- [ ] Verify Smart NGO Matching.
+- [ ] Verify FAQ section.
+- [ ] Verify chatbot responses.
+- [ ] Verify conversation history clearing.
+- [ ] Verify light and dark themes.
+
+## 6. Security and Configuration
+- [ ] Verify `.env` is excluded from Git.
+- [ ] Verify no service-role or secret credentials are committed.
+- [ ] Verify `schema.sql` has been run in Supabase.
+- [ ] Verify users cannot read other donors' donations.
+- [ ] Verify application configuration.
+
+## 7. Testing Record
+
+| Test Date | Feature Tested | Actual Result | Status |
+|---|---|---|---|
+| __________ | __________ | __________ | __________ |
+| __________ | __________ | __________ | __________ |
+| __________ | __________ | __________ | __________ |
+
+## Conclusion
+
+Testing results should be recorded after performing each test on the application. Any issue discovered should be documented for further review.
