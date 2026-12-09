@@ -1,0 +1,35 @@
+# FOODBRIDGE — TEAM CONTRIBUTIONS
+
+## Team Member 1 — Project Lead and Core Developer
+
+**Responsibilities:**
+- Developed the core FoodBridge mobile application.
+- Implemented registration and login functionality.
+- Integrated Supabase Authentication.
+- Developed food donation management.
+- Implemented NGO coordination and volunteer assignment.
+- Developed analytics and notification functionality.
+- Integrated supporting features such as Smart NGO Matching, chatbot, FAQ, and theme support.
+- Managed the main GitHub repository and project integration.
+
+## Team Member 2 — Documentation and Testing
+
+**Responsibilities:**
+- Created the project documentation.
+- Prepared the project overview.
+- Documented application features.
+- Prepared the testing checklist.
+- Reviewed project organization and documentation.
+- Participated in GitHub collaboration using a separate feature branch.
+- Prepared documentation changes for Pull Request review.
+
+## Collaboration Workflow
+
+- Both members use the shared FoodBridge GitHub repository.
+- Separate branches are used to organize contributions.
+- Changes are submitted through Pull Requests.
+- Contributions are reviewed before merging into the main project branch.
+
+## Conclusion
+
+Both team members contribute to the development and documentation process of FoodBridge. Their work is maintained through Git and GitHub to provide a clear and traceable collaboration history.

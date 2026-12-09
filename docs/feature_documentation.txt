@@ -1,0 +1,43 @@
+# FOODBRIDGE — FEATURE DOCUMENTATION
+
+## 1. User Registration and Authentication
+FoodBridge provides user registration and login for three roles: Food Donor, NGO Partner, and Volunteer. Supabase Authentication is used to manage user accounts, email confirmation and password reset (using a code sent by email). Users stay logged in between app launches.
+
+## 2. Food Donation Management
+Food Donors can create food donation records (food, quantity, preparation and best-before time, storage information and pickup address) and track their status: Pending, Accepted, Volunteer assigned, Picked up and Delivered.
+
+## 3. NGO Coordination
+NGO Partners can view available donations, accept or reject donation requests, and coordinate collection arrangements.
+
+## 4. Volunteer Assignment
+NGO Partners can assign volunteers to accepted donations and schedule food pickups.
+
+## 5. Food Collection and Tracking
+Volunteers can participate in the collection process and update the collection status through the application.
+
+## 6. User Profiles
+The application provides profile functionality for users to view and edit their account information and upload a profile photo.
+
+## 7. Impact Analytics
+FoodBridge includes analytics to present information about rescued meals, completed donations, and community participation.
+
+## 8. Notifications
+The application provides notifications to communicate relevant donation and collection updates.
+
+## 9. Smart NGO Matching
+The Smart NGO Matching feature ranks NGO partners for a donation by location, current workload and number of completed donations, and lets the donor send a request to the chosen NGO.
+
+## 10. FAQ Section
+A Frequently Asked Questions section provides information to help users understand the application.
+
+## 11. In-App Chatbot
+FoodBridge includes a chatbot that provides predefined responses to common user queries. Conversation history is saved and can be cleared by the user.
+
+## 12. Theme Support
+The application supports light and dark themes, and remembers the user's choice.
+
+## 13. QR Tracking
+QR-based tracking is a planned enhancement and is not included in the current implemented feature set.
+
+## Conclusion
+These features work together to support food donation coordination between donors, NGOs, and volunteers through a single mobile application built with Python and Flet.

@@ -1,0 +1,43 @@
+# FOODBRIDGE — PROJECT OVERVIEW
+
+## 1. Introduction
+
+FoodBridge is a mobile application designed to reduce food wastage by connecting food donors, NGO partners, and volunteers. The platform helps coordinate the redistribution of surplus food to communities that need it.
+
+## 2. Problem Statement
+
+Restaurants, hotels, and event organizers may have surplus food that remains unused. At the same time, NGOs and communities may need food resources. FoodBridge aims to connect these groups through a common digital platform.
+
+## 3. Project Objectives
+
+- Reduce avoidable food wastage.
+- Connect food donors with NGO partners.
+- Coordinate food collection and delivery through volunteers.
+- Improve donation tracking and transparency.
+- Encourage community participation in food redistribution.
+
+## 4. Target Users
+
+- **Food Donors:** Restaurants, hotels, and event organizers who have surplus food.
+- **NGO Partners:** Organizations that accept and coordinate food donations.
+- **Volunteers:** People who assist with food collection and delivery.
+
+## 5. Technologies Used
+
+- Python
+- Flet (cross-platform mobile and desktop UI)
+- Supabase (PostgreSQL database and Storage)
+- Supabase Authentication
+- supabase-py and python-dotenv
+
+## 6. Project Scope
+
+FoodBridge provides registration and login, role-based access, food donation management, NGO coordination, volunteer assignment, pickup scheduling, notifications, impact analytics, and supporting information features.
+
+## 7. Expected Impact
+
+The project aims to make surplus food redistribution more organized and accessible while encouraging collaboration between donors, NGOs, and volunteers.
+
+## 8. Conclusion
+
+FoodBridge uses mobile technology to support food rescue and community participation. It aims to create a practical connection between surplus food providers and organizations working to support people in need.
