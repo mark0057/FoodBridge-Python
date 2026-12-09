@@ -1,0 +1,19 @@
+[project]
+name = "foodbridge"
+version = "1.0.0"
+description = "FoodBridge - connecting surplus food with communities that need it."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=1.0",
+    "supabase>=2.10",
+    "python-dotenv>=1.0",
+]
+
+[tool.flet]
+org = "com.soham2904"
+product = "FoodBridge"
+company = "FoodBridge Team"
+
+[tool.flet.app]
+path = "."

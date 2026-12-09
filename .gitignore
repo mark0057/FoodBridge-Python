@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Flet build output
+build/
+storage/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
