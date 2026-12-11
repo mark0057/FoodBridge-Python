@@ -41,6 +41,10 @@ def build(app):
         if not (phone.isdigit() and len(phone) == 10):
             app.alert("Invalid Phone", "Please enter a 10-digit contact phone number.")
             return
+            
+        if len(food_name.value.strip()) > 100:
+            app.alert("Name Too Long", "Food item name must be 100 characters or fewer.")
+            return
 
         data = {
             "food_name": food_name.value.strip(),
