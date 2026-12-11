@@ -36,6 +36,11 @@ def build(app):
         except ValueError:
             app.alert("Invalid Quantity", "Quantity must be a whole number greater than 0.")
             return
+        
+        phone = contact_phone.value.strip().replace(" ", "")
+        if not (phone.isdigit() and len(phone) == 10):
+            app.alert("Invalid Phone", "Please enter a 10-digit contact phone number.")
+            return
 
         data = {
             "food_name": food_name.value.strip(),
