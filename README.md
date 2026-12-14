@@ -93,6 +93,16 @@ FoodBridge/
    flet run --android main.py  # shows a QR code: scan it with the Flet app on your phone
    ```
 
+## Troubleshooting Guide
+
+| Problem | Possible Solution |
+|---|---|
+| Supabase URL is missing | Check that the `.env` file contains the correct Supabase URL. |
+| Supabase authentication fails | Verify your Supabase credentials and authentication settings. |
+| Dependencies are missing | Run `pip install -r requirements.txt`. |
+| Application fails to start | Check terminal output for errors and verify project configuration. |
+| Database connection fails | Verify your Supabase URL, API key and internet connection. |
+| Git changes are not appearing | Run `git status` and ensure the correct branch is selected. |
 ## Building an Android app
 
 ```bash
