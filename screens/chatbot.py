@@ -15,8 +15,6 @@ WELCOME = "Hi! I'm the FoodBridge Assistant 🌿. Ask me about donating, NGOs, v
 
 # (keywords, answer). The first rule with a matching keyword wins.
 RULES = [
-    (["hello", "hi", "hey", "namaste"], "Hello! 👋 How can I help you with FoodBridge today?"),
-    (["donate", "donation", "add food", "list food"], "To donate, open your dashboard and tap ➕ Add Donation. Add the food, quantity, when it was prepared, best-before time and pickup address."),
     (["safe", "safety", "expire", "stale", "fresh", "storage"], "Only donate food that is fresh and stored safely. Hot food should stay hot, cold food cold, and always mention the best-before time so NGOs can plan pickup."),
     (["status", "track", "where is", "my donations"], "Open 📦 My Donations or 🔔 Notifications to see each donation's status: Pending → Accepted → Volunteer assigned → Picked up → Delivered."),
     (["match", "which ngo", "best ngo", "smart"], "Smart NGO Matching ranks NGOs by location, how busy they are and their track record. Open it from your donor dashboard."),
@@ -27,9 +25,15 @@ RULES = [
     (["profile", "photo", "name", "edit"], "Go to Profile → Edit Profile to change your name, phone, address or profile photo."),
     (["dark", "theme", "light", "mode"], "Tap 🌙 / ☀️ at the top of your dashboard to switch themes."),
     (["impact", "analytics", "stats", "meals"], "Impact Analytics shows meals rescued, donations completed and community members. Open it from the ☰ menu."),
+    # General rules go last so specific questions are answered first.
+    (["donate", "donation", "add food", "list food"], "To donate, open your dashboard and tap ➕ Add Donation. Add the food, quantity, when it was prepared, best-before time and pickup address."),
     (["contact", "help", "support"], "Check Help & FAQ in the ☰ menu. For a specific pickup, use the phone number shown on the donation card."),
     (["thank", "thanks"], "You're welcome! Every rescued meal matters. 💚"),
+    (["hello", "hi", "hey", "namaste"], "Hello! 👋 How can I help you with FoodBridge today?"),
 ]
+    
+    
+
 
 ROLE_TIPS = {
     "donor": "Tip: listing food early gives NGOs more time to arrange pickup.",
